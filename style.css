@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.login{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color:rgba(225, 222, 222, 0.216);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+.form-div{
+    height: 55%;
+    width: 30%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.207);
+    padding:20px 10px;
+    border-radius: 10px;
+}
+.form-div .log-title{
+    height: 30%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.form-div form{
+    height: 65%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+
+}
+.form-div form .form-group{
+    width: 100%;
+    height: 15%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.form-div form .form-group input{
+    height: 90%;
+    width: 100%;
+    border-radius: 5px;
+    padding: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.133);
+}
+.form-div form button{
+    height: 15%;
+    width: 99%;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.login .Reg-log span{
+    color: blue;
+    cursor: pointer;
+}
+.Register{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+.Registration-div .log-title{
+    height: 30%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.Register .log-Reg span{
+    color: blue;
+    cursor: pointer;
+}
+.Register .form-div form button{
+    height: 15%;
+    width: 99%;
+    background-color: rgb(7, 104, 27);
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.dashboard{
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+.dashboard .left{
+    background-color: blueviolet;
+    height: 100%;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.dashboard .right{
+    background-color: rgb(226, 43, 186);
+    width: 70%;
+}
