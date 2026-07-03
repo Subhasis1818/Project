@@ -18,13 +18,13 @@
             </div>
             <form class="login-form" action="">
                  <div class="form-group">
-                    <label for="username">Username</label>
-                    <input type="text" id="username">
+                    <label for="login-username">Username</label>
+                    <input type="text" id="login-username">
                 </div>
 
                 <div class="form-group">
-                    <label for="password">Password</label>
-                    <input type="password" id="password">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password">
                 </div>
                 <button class="login-btn">Login</button>
                 
@@ -40,13 +40,13 @@
             </div>
             <form action="" class="REG-FORM">
                  <div class="form-group">
-                    <label for="username">Choose a Username</label>
-                    <input type="text" id="username">
+                    <label for="register-username">Choose a Username</label>
+                    <input type="text" id="register-username">
                 </div>
 
                 <div class="form-group">
-                    <label for="password">Password</label>
-                    <input type="password" id="password">
+                    <label for="register-password">Password</label>
+                    <input type="password" id="register-password">
                 </div>
                 <button class="Register-btn">Register</button>
                 
@@ -71,9 +71,13 @@
 
         </div>
         <div class="right">
-            <div class="nav"></div>
+            <div class="nav">
+            </div>
             <div class="body">
-                <div class="heading"></div>
+                <div class="heading">
+                    <h1>Financial Overview</h1>
+                    <p>Real-time tracking application</p>
+                </div>
                 <div class="balance"></div>
                 <div class="total-income"></div>
                 <div class="total-expense"></div>
@@ -81,43 +85,57 @@
                 <div class="cashFlow">
                     <canvas id="myChart"></canvas>
                 </div>
-                <div class="Prefences"></div>
-                <div class="transactions"></div>
+                <div class="Prefences">
+                    <h3>Preferences</h3>
+                    <div class="pref-row">
+                        <p>Dark Mode</p>
+                        <label class="switch">
+                            <input type="checkbox" id="darkModeToggle">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <hr>
+                    <button class="reset-btn" id="resetDataBtn">
+                        <i class="ri-delete-bin-line"></i> Reset All Data
+                    </button>
+                </div>
+                
             </div>
+            <div class="transactions"></div>
         </div>
     </div>
-    <div class="trans-cont">
+        <div class="trans-cont">
         <div class="trans-form-div">
             <div class="head">
                 <h3>Add Transaction</h3>
                 <h3 class="cross">X</h3>
             </div>
-            <div class="Desc-cont">
+            <form class="Desc-cont" id="transactionForm">
                 <div class="cont-1">
                     <label for="form-type">Type</label>
                     <br>
-                    <select name="" id="form-type">
+                    <select name="type" id="form-type">
                         <option value="Expense">Expense</option>
                         <option value="Income">Income</option>
                     </select>
                 </div>
                 <div class="cont-2">
                     <label for="form-desc">Description</label>
-                    <input type="text" id="form-desc" placeholder="e.g. Amazon,Salary, Coffe">
+                    <input type="text" id="form-desc" name="description" placeholder="e.g. Amazon,Salary, Coffe" required>
                 </div>
                 <div class="cont-3">
                     <div class="cont-3-left">
                         <label for="amm">Ammount</label>
-                        <input type="number" id="amm">
+                        <input type="number" id="amm" name="amount" required>
                     </div>
                     <div class="cont-3-right">
-                        <label for="Date">Date</label>
-                        <input type="date">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date" required>
                     </div>
                 </div>
                 <div class="cont-4">
-                    <label for="cat">Category</label>
-                    <select id="category">
+                    <label for="category">Category</label>
+                    <select id="category" name="category">
                         <option value="" disabled selected>Select a category</option>
                         <option value="food">Food & Dining</option>
                         <option value="shopping">Shopping</option>
@@ -129,8 +147,10 @@
                         <option value="other">Other</option>
                     </select>
                 </div>
-                <button>Save Transaction</button>
-            </div>
+                <button type="submit">Save Transaction</button>
+            </form>
+        </div>
+    </div>
         </div>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
